@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: db227e9f6e5beda47ae123460bb1db44
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dialogPanel: {instanceID: 0}
+  - dialogText: {instanceID: 0}
+  - personName: {instanceID: 0}
+  - aurelianImage: {instanceID: 0}
+  - pangeranAurelian: {fileID: -2753817263770915628, guid: be468815ae0391245b34186ccd79138d, type: 3}
+  - patahKakiAurelian: {fileID: 9130935514981268518, guid: 2ee7be48cd944204ca2637f67d6d6cf3, type: 3}
+  - aurelianKucing: {fileID: 2869340424397494806, guid: 5abdf11172dbd6040a3cf655eb7a8f86, type: 3}
+  - aurelianCanvasGroup: {instanceID: 0}
+  - eriathImage: {instanceID: 0}
+  - eriathDefault: {fileID: -8288310433480853622, guid: d8865051a0e32d3458580cfcbb5de627, type: 3}
+  - eriathKaki: {instanceID: 0}
+  - eriathNyihir: {instanceID: 0}
+  - bgmSource: {instanceID: 0}
+  - sfxSource: {instanceID: 0}
+  - bgmClip: {instanceID: 0}
+  - whisperClip: {instanceID: 0}
+  - screamCrackClip: {instanceID: 0}
+  - meowClip: {instanceID: 0}
+  - evilLaughClip: {instanceID: 0}
+  - jumpscareClip: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

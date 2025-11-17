@@ -72,7 +72,7 @@ public class GameManager : MonoBehaviour
     public void UseKey()
     {
         hasKey = false;
-        Debug.Log("🗝️ Kunci telah digunakan!");
+        Debug.Log("🗝 Kunci telah digunakan!");
 
         if (keyIconUI != null)
             keyIconUI.SetActive(false);
@@ -82,7 +82,7 @@ public class GameManager : MonoBehaviour
     public void TalkToNPC()
     {
         hasTalkedToNPC = true;
-        Debug.Log("🗣️ Pemain sudah berbicara dengan NPC.");
+        Debug.Log("🗣 Pemain sudah berbicara dengan NPC.");
         OpenLockedGate();
     }
 
@@ -100,7 +100,7 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("⚠️ lockedGateObject atau openGateSprite belum diatur di Inspector.");
+            Debug.LogWarning("⚠ lockedGateObject atau openGateSprite belum diatur di Inspector.");
         }
     }
 

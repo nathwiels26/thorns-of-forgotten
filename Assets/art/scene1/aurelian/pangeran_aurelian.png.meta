@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      pangeran_aurelian_0: -2753817263770915628
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

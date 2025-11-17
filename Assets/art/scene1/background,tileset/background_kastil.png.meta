@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      background_kastil_0: -5259622846259793177
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

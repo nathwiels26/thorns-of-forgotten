@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      patah_kaki_aurelian_0: 9130935514981268518
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

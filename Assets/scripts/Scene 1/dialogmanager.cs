@@ -49,12 +49,10 @@ public class DialogManager : MonoBehaviour
         currentLine = 0;
 
         if (dialogPanel != null)
-            dialogPanel.SetActive(false);
+            dialogPanel.SetActive(false); // Matikan panel di awal
 
         if (fadePanel != null)
-        {
-            fadePanel.SetActive(false); // Matikan di awal
-        }
+            fadePanel.SetActive(false); // Matikan transisi fade di awal
 
         if (bgmSource != null && bgmClip != null)
         {
@@ -63,7 +61,7 @@ public class DialogManager : MonoBehaviour
             bgmSource.Play();
         }
 
-        StartDialog(); // Mulai dialog langsung
+        StartDialog();
     }
 
     void Update()
@@ -82,11 +80,12 @@ public class DialogManager : MonoBehaviour
             return;
         }
 
-        if (dialogPanel != null)
-            dialogPanel.SetActive(true);
-
         currentLine = 0;
         isDialogActive = true;
+
+        if (dialogPanel != null)
+            dialogPanel.SetActive(true); // ✅ Tambahkan baris ini agar panel muncul
+
         ShowDialog();
     }
 
@@ -101,6 +100,7 @@ public class DialogManager : MonoBehaviour
                 dialogText.text = parts[1];
             }
 
+            // Ganti sprite karakter berdasarkan line
             if (aurelianImage != null)
             {
                 switch (currentLine)
@@ -131,12 +131,13 @@ public class DialogManager : MonoBehaviour
                 }
             }
 
+            // SFX berdasarkan line
             switch (currentLine)
             {
-                case 6: if (sfxSource && whisperClip) sfxSource.PlayOneShot(whisperClip); break;
-                case 7: if (sfxSource && screamCrackClip) sfxSource.PlayOneShot(screamCrackClip); break;
-                case 15: if (sfxSource && evilLaughClip) sfxSource.PlayOneShot(evilLaughClip); break;
-                case 16: if (sfxSource && meowClip) sfxSource.PlayOneShot(meowClip); break;
+                case 6:  sfxSource?.PlayOneShot(whisperClip); break;
+                case 7:  sfxSource?.PlayOneShot(screamCrackClip); break;
+                case 15: sfxSource?.PlayOneShot(evilLaughClip); break;
+                case 16: sfxSource?.PlayOneShot(meowClip); break;
             }
         }
         else

@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      eriat_kaki_0: -1570533301419075344
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
